@@ -1,5 +1,10 @@
-# WIFI SIGNAL SNIFFER
+# Wi-Fi Signal Sniffer
 ### DIY Elektronics
+
+<img width="1280" height="720" alt="2026-11-28_12-47-13" src="https://github.com/user-attachments/assets/cd3c7387-2719-4887-8871-bde7b4f6c0fc" />
+
+<img width="1280" height="720" alt="2026-11-28_12-47-23" src="https://github.com/user-attachments/assets/1b241c61-9d3b-4698-812b-66fb935758e0" />
+
 
 A simple ESP32-based Wi-Fi signal scanner featuring a 2.8-inch ILI9341 TFT display.
 
